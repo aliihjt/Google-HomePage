@@ -1,5 +1,7 @@
 # Google Main Page Chrome Extension
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 ## Description
 
 Replace Edge Main Home Page With Google. This extension is open-source, and you can contribute to this project on GitHub.
